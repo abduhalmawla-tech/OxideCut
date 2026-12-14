@@ -103,7 +103,7 @@ Invoke-WebRequest $a.browser_download_url -OutFile $f
 <div dir="ltr" align="left">
 
 ```powershell
-& "$env:LOCALAPPDATA\Programs\OxideCut\unins000.exe" /VERYSILENT
+& "$env:LOCALAPPDATA\Programs\OxideCut\uninstall.exe" --uninstall /VERYSILENT
 ```
 
 </div>

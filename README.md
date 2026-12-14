@@ -93,7 +93,7 @@ To install into a folder of your choice and in the language of your choice, add 
 To remove it silently (use your install folder if you chose another one):
 
 ```powershell
-& "$env:LOCALAPPDATA\Programs\OxideCut\unins000.exe" /VERYSILENT
+& "$env:LOCALAPPDATA\Programs\OxideCut\uninstall.exe" --uninstall /VERYSILENT
 ```
 
 Your settings in `%APPDATA%\OxideCut` are kept.
